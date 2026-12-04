@@ -48,15 +48,6 @@ Compressive strength is the most important property of concrete, but measuring i
 - Random Forest Regressor
 - Gradient Boosting Regressor
 
-## 📊 Results
-
-| Model | R² Score | MAE | RMSE |
-|---|---|---|---|
-| Linear Regression | _add_ | _add_ | _add_ |
-| Decision Tree | _add_ | _add_ | _add_ |
-| Random Forest | _add_ | _add_ | _add_ |
-| Gradient Boosting | _add_ | _add_ | _add_ |
-
 > ✅ **Best model:** _add model name_ with an R² of _add value_.
 
 ## 🔍 Key Insights
